@@ -1,0 +1,449 @@
+{
+  "id": 6482372591867,
+  "admin_graphql_api_id": "gid:\\/\\/shopify\\/Order\\/6482372591867",
+  "app_id": 234538401793,
+  "browser_ip": null,
+  "buyer_accepts_marketing": false,
+  "cancel_reason": null,
+  "cancelled_at": null,
+  "cart_token": null,
+  "checkout_id": null,
+  "checkout_token": null,
+  "client_details": null,
+  "closed_at": null,
+  "confirmation_number": "8X38RNRGJ",
+  "confirmed": true,
+  "contact_email": "shobana85kar@gmail.com",
+  "created_at": "2025-08-21T09:20:46+05:30",
+  "currency": "INR",
+  "current_shipping_price_set": {
+    "shop_money": {
+      "amount": "0.00",
+      "currency_code": "INR"
+    },
+    "presentment_money": {
+      "amount": "0.00",
+      "currency_code": "INR"
+    }
+  },
+  "current_subtotal_price": "1195.00",
+  "current_subtotal_price_set": {
+    "shop_money": {
+      "amount": "1195.00",
+      "currency_code": "INR"
+    },
+    "presentment_money": {
+      "amount": "1195.00",
+      "currency_code": "INR"
+    }
+  },
+  "current_total_additional_fees_set": null,
+  "current_total_discounts": "0.00",
+  "current_total_discounts_set": {
+    "shop_money": {
+      "amount": "0.00",
+      "currency_code": "INR"
+    },
+    "presentment_money": {
+      "amount": "0.00",
+      "currency_code": "INR"
+    }
+  },
+  "current_total_duties_set": null,
+  "current_total_price": "1195.00",
+  "current_total_price_set": {
+    "shop_money": {
+      "amount": "1195.00",
+      "currency_code": "INR"
+    },
+    "presentment_money": {
+      "amount": "1195.00",
+      "currency_code": "INR"
+    }
+  },
+  "current_total_tax": "0.00",
+  "current_total_tax_set": {
+    "shop_money": {
+      "amount": "0.00",
+      "currency_code": "INR"
+    },
+    "presentment_money": {
+      "amount": "0.00",
+      "currency_code": "INR"
+    }
+  },
+  "customer_locale": null,
+  "device_id": null,
+  "discount_codes": [],
+  "duties_included": false,
+  "email": "shobana85kar@gmail.com",
+  "estimated_taxes": false,
+  "financial_status": "paid",
+  "fulfillment_status": null,
+  "landing_site": null,
+  "landing_site_ref": null,
+  "location_id": null,
+  "merchant_business_entity_id": "MTYxNjY2NjU2NTA3",
+  "merchant_of_record_app_id": null,
+  "name": "#FSK21739",
+  "note": null,
+  "note_attributes": [
+    {
+      "name": "Paid via",
+      "value": "Razorpay Magic Checkout"
+    },
+    {
+      "name": "Device_details_IP",
+      "value": "49.205.207.82"
+    },
+    {
+      "name": "cart_token",
+      "value": "hWN22etseku347sQ4OmWUfoq?key=39da49b192d56e4b24592fc82c479630"
+    },
+    {
+      "name": "payment_method",
+      "value": "upi"
+    }
+  ],
+  "number": 20739,
+  "order_number": 21739,
+  "order_status_url": "https:\\/\\/freshkatch.in\\/61666656507\\/orders\\/9cc21832ddde03faefb0c8f76b2b8da6\\/authenticate?key=8ec38d790f6d733fd83037a2e4ee4d2b",
+  "original_total_additional_fees_set": null,
+  "original_total_duties_set": null,
+  "payment_gateway_names": [
+    "Razorpay"
+  ],
+  "phone": "+917010858080",
+  "po_number": null,
+  "presentment_currency": "INR",
+  "processed_at": "2025-08-21T09:20:46+05:30",
+  "reference": null,
+  "referring_site": null,
+  "source_identifier": null,
+  "source_name": "234538401793",
+  "source_url": null,
+  "subtotal_price": "1195.00",
+  "subtotal_price_set": {
+    "shop_money": {
+      "amount": "1195.00",
+      "currency_code": "INR"
+    },
+    "presentment_money": {
+      "amount": "1195.00",
+      "currency_code": "INR"
+    }
+  },
+  "tags": "23 Aug 2025, 6 AM - 10 AM, Local Delivery, Location 1, Magic, upi",
+  "tax_exempt": false,
+  "tax_lines": [],
+  "taxes_included": true,
+  "test": false,
+  "token": "9cc21832ddde03faefb0c8f76b2b8da6",
+  "total_cash_rounding_payment_adjustment_set": {
+    "shop_money": {
+      "amount": "0.00",
+      "currency_code": "INR"
+    },
+    "presentment_money": {
+      "amount": "0.00",
+      "currency_code": "INR"
+    }
+  },
+  "total_cash_rounding_refund_adjustment_set": {
+    "shop_money": {
+      "amount": "0.00",
+      "currency_code": "INR"
+    },
+    "presentment_money": {
+      "amount": "0.00",
+      "currency_code": "INR"
+    }
+  },
+  "total_discounts": "0.00",
+  "total_discounts_set": {
+    "shop_money": {
+      "amount": "0.00",
+      "currency_code": "INR"
+    },
+    "presentment_money": {
+      "amount": "0.00",
+      "currency_code": "INR"
+    }
+  },
+  "total_line_items_price": "1195.00",
+  "total_line_items_price_set": {
+    "shop_money": {
+      "amount": "1195.00",
+      "currency_code": "INR"
+    },
+    "presentment_money": {
+      "amount": "1195.00",
+      "currency_code": "INR"
+    }
+  },
+  "total_outstanding": "0.00",
+  "total_price": "1195.00",
+  "total_price_set": {
+    "shop_money": {
+      "amount": "1195.00",
+      "currency_code": "INR"
+    },
+    "presentment_money": {
+      "amount": "1195.00",
+      "currency_code": "INR"
+    }
+  },
+  "total_shipping_price_set": {
+    "shop_money": {
+      "amount": "0.00",
+      "currency_code": "INR"
+    },
+    "presentment_money": {
+      "amount": "0.00",
+      "currency_code": "INR"
+    }
+  },
+  "total_tax": "0.00",
+  "total_tax_set": {
+    "shop_money": {
+      "amount": "0.00",
+      "currency_code": "INR"
+    },
+    "presentment_money": {
+      "amount": "0.00",
+      "currency_code": "INR"
+    }
+  },
+  "total_tip_received": "0.00",
+  "total_weight": 0,
+  "updated_at": "2025-08-21T09:21:04+05:30",
+  "user_id": null,
+  "billing_address": {
+    "first_name": "Shobana",
+    "address1": "69\\/1A, Shree baireshwara nilaya, flat number 301,  opp to hopt hotel Sarjapur main road, Kaikondarahally",
+    "phone": "+917010858080",
+    "city": "Bangalore",
+    "zip": "560035",
+    "province": "Karnataka",
+    "country": "India",
+    "last_name": "Saravana",
+    "address2": null,
+    "company": null,
+    "latitude": 12.9141537,
+    "longitude": 77.6782459,
+    "name": "Shobana Saravana",
+    "country_code": "IN",
+    "province_code": "KA"
+  },
+  "customer": {
+    "id": 7637227241723,
+    "created_at": "2024-08-24T07:58:59+05:30",
+    "updated_at": "2025-08-21T09:20:47+05:30",
+    "first_name": "Shobana",
+    "last_name": "Saravana kumar",
+    "state": "disabled",
+    "note": "Subscribed to Whatsapp",
+    "verified_email": true,
+    "multipass_identifier": null,
+    "tax_exempt": false,
+    "email": "shobana85kar@gmail.com",
+    "phone": null,
+    "currency": "INR",
+    "tax_exemptions": [],
+    "admin_graphql_api_id": "gid:\\/\\/shopify\\/Customer\\/7637227241723",
+    "default_address": {
+      "id": 9520664477947,
+      "customer_id": 7637227241723,
+      "first_name": "Shobana",
+      "last_name": "Saravana",
+      "company": null,
+      "address1": "69\\/1A, Shree baireshwara nilaya, flat number 301,  opp to hopt hotel Sarjapur main road, Kaikondarahally",
+      "address2": null,
+      "city": "Bangalore",
+      "province": "Karnataka",
+      "country": "India",
+      "zip": "560035",
+      "phone": "+919944215178",
+      "name": "Shobana Saravana",
+      "province_code": "KA",
+      "country_code": "IN",
+      "country_name": "India",
+      "default": true
+    }
+  },
+  "discount_applications": [],
+  "fulfillments": [],
+  "line_items": [
+    {
+      "id": 16047193555195,
+      "admin_graphql_api_id": "gid:\\/\\/shopify\\/LineItem\\/16047193555195",
+      "attributed_staffs": [],
+      "current_quantity": 1,
+      "fulfillable_quantity": 1,
+      "fulfillment_service": "manual",
+      "fulfillment_status": null,
+      "gift_card": false,
+      "grams": 0,
+      "name": "Blue Crab - 1 kg \\/ Cleaned and Cut -003",
+      "price": "980.00",
+      "price_set": {
+        "shop_money": {
+          "amount": "980.00",
+          "currency_code": "INR"
+        },
+        "presentment_money": {
+          "amount": "980.00",
+          "currency_code": "INR"
+        }
+      },
+      "product_exists": true,
+      "product_id": 7542628352251,
+      "properties": [],
+      "quantity": 1,
+      "requires_shipping": true,
+      "sales_line_item_group_id": null,
+      "sku": "",
+      "taxable": true,
+      "title": "Blue Crab",
+      "total_discount": "0.00",
+      "total_discount_set": {
+        "shop_money": {
+          "amount": "0.00",
+          "currency_code": "INR"
+        },
+        "presentment_money": {
+          "amount": "0.00",
+          "currency_code": "INR"
+        }
+      },
+      "variant_id": 42518097297659,
+      "variant_inventory_management": "shopify",
+      "variant_title": "1 kg \\/ Cleaned and Cut -003",
+      "vendor": "freshkatch",
+      "tax_lines": [],
+      "duties": [],
+      "discount_allocations": []
+    },
+    {
+      "id": 16047193587963,
+      "admin_graphql_api_id": "gid:\\/\\/shopify\\/LineItem\\/16047193587963",
+      "attributed_staffs": [],
+      "current_quantity": 1,
+      "fulfillable_quantity": 1,
+      "fulfillment_service": "manual",
+      "fulfillment_status": null,
+      "gift_card": false,
+      "grams": 0,
+      "name": "Sardine (Chaalai) - 500 gms \\/ Cleaned",
+      "price": "215.00",
+      "price_set": {
+        "shop_money": {
+          "amount": "215.00",
+          "currency_code": "INR"
+        },
+        "presentment_money": {
+          "amount": "215.00",
+          "currency_code": "INR"
+        }
+      },
+      "product_exists": true,
+      "product_id": 7548017180923,
+      "properties": [
+        {
+          "name": "_instoreAppId",
+          "value": "FT=delivery\\u0026TS=1755748141028\\u0026LID=9tqgEkjBvvDjFztsAgK3xs\\u0026DD=Sat, 23 Aug 2025\\u0026DT=6 AM - 10 AM"
+        }
+      ],
+      "quantity": 1,
+      "requires_shipping": true,
+      "sales_line_item_group_id": null,
+      "sku": "",
+      "taxable": true,
+      "title": "Sardine (Chaalai)",
+      "total_discount": "0.00",
+      "total_discount_set": {
+        "shop_money": {
+          "amount": "0.00",
+          "currency_code": "INR"
+        },
+        "presentment_money": {
+          "amount": "0.00",
+          "currency_code": "INR"
+        }
+      },
+      "variant_id": 42533821022459,
+      "variant_inventory_management": "shopify",
+      "variant_title": "500 gms \\/ Cleaned",
+      "vendor": "freshkatch",
+      "tax_lines": [],
+      "duties": [],
+      "discount_allocations": []
+    }
+  ],
+  "payment_terms": null,
+  "refunds": [],
+  "shipping_address": {
+    "first_name": "Shobana",
+    "address1": "69\\/1A, Shree baireshwara nilaya, flat number 301,  opp to hopt hotel Sarjapur main road, Kaikondarahally",
+    "phone": "+917010858080",
+    "city": "Bangalore",
+    "zip": "688888884",
+    "province": "Karnataka",
+    "country": "India",
+    "last_name": "Saravana",
+    "address2": null,
+    "company": null,
+    "latitude": 12.9141537,
+    "longitude": 77.6782459,
+    "name": "Shobana Saravana",
+    "country_code": "IN",
+    "province_code": "KA"
+  },
+  "shipping_lines": [
+    {
+      "id": 5268066566395,
+      "carrier_identifier": null,
+      "code": "Standard Shipping",
+      "current_discounted_price_set": {
+        "shop_money": {
+          "amount": "0.00",
+          "currency_code": "INR"
+        },
+        "presentment_money": {
+          "amount": "0.00",
+          "currency_code": "INR"
+        }
+      },
+      "discounted_price": "0.00",
+      "discounted_price_set": {
+        "shop_money": {
+          "amount": "0.00",
+          "currency_code": "INR"
+        },
+        "presentment_money": {
+          "amount": "0.00",
+          "currency_code": "INR"
+        }
+      },
+      "is_removed": false,
+      "phone": null,
+      "price": "0.00",
+      "price_set": {
+        "shop_money": {
+          "amount": "0.00",
+          "currency_code": "INR"
+        },
+        "presentment_money": {
+          "amount": "0.00",
+          "currency_code": "INR"
+        }
+      },
+      "requested_fulfillment_service_id": null,
+      "source": null,
+      "title": "Standard Shipping",
+      "tax_lines": [],
+      "discount_allocations": []
+    }
+  ],
+  "returns": []
+}
